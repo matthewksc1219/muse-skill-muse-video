@@ -1,0 +1,5 @@
+name: muse_video
+title: 影片前期策劃 Video Pre-Production
+description: 影片項目開拍／生成之前嘅策劃：創意方向、劇本大綱、分鏡、美術方向同交付清單，唔做實際生成。
+category: Media
+include_in_prompt: true
